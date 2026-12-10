@@ -9,6 +9,7 @@ Arsitektur: Frontend statis (`index.html`) -> Vercel Serverless Functions (`/api
       health.js
       firebase-config.js
       me.js
+      stats.js
       reports.js
       partnerships.js
       admin/reports/[id]/status.js
@@ -29,7 +30,7 @@ Arsitektur: Frontend statis (`index.html`) -> Vercel Serverless Functions (`/api
 
 ## Environment variable (set di Vercel, jangan di-commit)
 
-Server: GEO_SALT (rahasia acak untuk menyamarkan koordinat publik), FIREBASE_PROJECT_ID, FIREBASE_CLIENT_EMAIL, FIREBASE_PRIVATE_KEY (pakai \n untuk baris baru), FIREBASE_STORAGE_BUCKET
+Server: GEO_SALT (rahasia acak untuk menyamarkan koordinat publik), FIREBASE_PROJECT_ID, FIREBASE_CLIENT_EMAIL, FIREBASE_PRIVATE_KEY (pakai \\n untuk baris baru), FIREBASE_STORAGE_BUCKET
 Client (dikirim lewat /api/firebase-config): VITE_FIREBASE_API_KEY, VITE_FIREBASE_AUTH_DOMAIN, VITE_FIREBASE_PROJECT_ID, VITE_FIREBASE_STORAGE_BUCKET, VITE_FIREBASE_MESSAGING_SENDER_ID, VITE_FIREBASE_APP_ID
 
 ## Firestore
