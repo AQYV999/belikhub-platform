@@ -9,6 +9,7 @@ Arsitektur: Frontend statis (`index.html`) -> Vercel Serverless Functions (`/api
       health.js
       firebase-config.js
       me.js
+      stats.js
       reports.js
       partnerships.js
       admin/reports/[id]/status.js
